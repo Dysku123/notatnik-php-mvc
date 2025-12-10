@@ -1,0 +1,17 @@
+{
+    "name": "zakolak/notatnik",
+    "autoload": {
+        "psr-4": {
+            "Zakolak\\Notatnik\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Dysku123",
+            "email": "mskrystex@gmail.com"
+        }
+    ],
+    "require": {
+        "symfony/var-dumper": "^7.4"
+    }
+}
